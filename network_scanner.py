@@ -1,0 +1,1 @@
+print('[+] Network Scanner is active and running.')
